@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    
+    .about-section {
+      background: #f8f9fa;
+      padding: 60px 0;
+    }
+    .about-img {
+      border-radius: 15px;
+      max-width: 100%;
+    }
+    .highlight {
+      color: #0d6efd;
+      font-weight: 600;
+    }
+    .info-card {
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">NODE.JS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link " href="/home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left Content -->
+        <div class="col-md-6 mb-4 mb-md-0">
+          <h2 class="fw-bold mb-3">About <span class="highlight">Us</span></h2>
+          <p class="text-muted">
+            Welcome to <span class="highlight">MyWebsite</span>! We are passionate about delivering 
+            high-quality solutions that bring value to our users. Our mission is to 
+            create innovative, user-friendly, and reliable web applications tailored 
+            to modern needs.
+          </p>
+          <p class="text-muted">
+            With a team of dedicated professionals, we ensure every project is 
+            executed with precision, creativity, and care. Your success is 
+            our priority.
+          </p>
+          <a href="contact.html" class="btn btn-primary mt-3">Contact Us</a>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-md-6 text-center">
+          <img src="https://via.placeholder.com/500x350" alt="About Us" class="about-img shadow">
+        </div>
+      </div>
+
+      <!-- Cards Section -->
+      <div class="row mt-5 g-4">
+        <div class="col-md-4">
+          <div class="card info-card p-3 text-center">
+            <h5 class="fw-bold">Our Mission</h5>
+            <p class="text-muted">To build powerful, simple, and scalable digital products that help businesses grow.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card info-card p-3 text-center">
+            <h5 class="fw-bold">Our Vision</h5>
+            <p class="text-muted">To be a trusted global leader in web solutions and innovation.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card info-card p-3 text-center">
+            <h5 class="fw-bold">Our Values</h5>
+            <p class="text-muted">Integrity, innovation, and customer success are at the core of what we do.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">© 2025 MyWebsite. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
